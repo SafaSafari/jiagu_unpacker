@@ -5,8 +5,8 @@ Get started with Jiagu Unpacker in 60 seconds!
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/Jiagu-unpacker.git
-cd Jiagu-unpacker
+git clone https://github.com/SafaSafari/jiagu_unpacker.git
+cd jiagu_unpacker
 pip3 install pycryptodome
 ```
 
@@ -94,4 +94,4 @@ pip3 install pycryptodome
 
 ---
 
-Need help? [Open an issue](https://github.com/yourusername/Jiagu-unpacker/issues)
+Need help? [Open an issue](https://github.com/SafaSafari/jiagu_unpacker/issues)

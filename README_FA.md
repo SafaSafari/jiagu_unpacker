@@ -35,8 +35,8 @@ Jiagu (加固) یک بسته‌بند محبوب اندروید است که بر
 
 ```bash
 # کلون کردن مخزن
-git clone https://github.com/yourusername/Jiagu-unpacker.git
-cd Jiagu-unpacker
+git clone https://github.com/SafaSafari/jiagu_unpacker.git
+cd jiagu_unpacker
 
 # نصب وابستگی‌ها
 pip3 install pycryptodome
@@ -127,7 +127,7 @@ XOR_LENGTH = 112
 ## ساختار فایل‌ها
 
 ```
-Jiagu-unpacker/
+jiagu_unpacker/
 ├── jiagu_unpacker.py      # اسکریپت اصلی باز کننده بسته
 ├── zip_decrypt.py         # حذف فلگ رمزگذاری ZIP
 ├── README.md              # مستندات انگلیسی
@@ -269,7 +269,7 @@ pip3 install pycryptodome
 
 ## تغییرات
 
-### نسخه 1.0.0 (2024)
+### نسخه 1.0.0 (2025)
 - انتشار اولیه
 - پشتیبانی از رمزگشایی AES-CBC و XOR
 - دور زدن خودکار رمز ZIP

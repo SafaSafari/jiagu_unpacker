@@ -35,8 +35,8 @@ This tool reverses the packing process to recover the original application code.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/Jiagu-unpacker.git
-cd Jiagu-unpacker
+git clone https://github.com/SafaSafari/jiagu_unpacker.git
+cd jiagu_unpacker
 
 # Install dependencies
 pip3 install pycryptodome
@@ -127,7 +127,7 @@ The `zip_decrypt.py` module works by:
 ## File Structure
 
 ```
-Jiagu-unpacker/
+jiagu_unpacker/
 ├── jiagu_unpacker.py      # Main unpacker script
 ├── zip_decrypt.py         # ZIP encryption flag removal
 ├── README.md              # English documentation
@@ -269,7 +269,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Changelog
 
-### Version 1.0.0 (2024)
+### Version 1.0.0 (2025)
 - Initial release
 - AES-CBC and XOR decryption support
 - Automatic ZIP password bypass

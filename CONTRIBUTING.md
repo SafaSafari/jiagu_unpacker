@@ -60,8 +60,8 @@ For feature requests, please describe:
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/Jiagu-unpacker.git
-cd Jiagu-unpacker
+git clone https://github.com/YOUR_USERNAME/jiagu_unpacker.git
+cd jiagu_unpacker
 
 # Create a virtual environment
 python3 -m venv venv
