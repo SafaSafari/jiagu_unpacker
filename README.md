@@ -2,6 +2,8 @@
 
 A Python tool to unpack and extract original DEX files from Android APKs protected by the Jiagu (加固) packer. This tool automatically handles both standard and password-protected ZIP archives.
 
+**How the format works:** [Unpacking Jiagu without running the app](https://safa.re/posts/unpacking-jiagu/)
+
 ## Features
 
 - **Automatic DEX Extraction**: Extracts original `classes.dex` files from Jiagu-packed APKs
